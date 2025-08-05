@@ -1,0 +1,84 @@
+.modalBackdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  backdrop-filter: blur(6px);
+  }
+  
+.modalBox {
+  position: fixed;
+  background: white;
+  background-color: #222222;
+  border: 2px solid #4ef09d;
+  color: #fff;
+  border-radius: 1rem;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 500px; 
+  padding: 50px;
+  max-width: 90vw;
+  text-align: center;
+  }
+
+.editModalBox {
+  position: fixed;
+  background-color: #222222;
+  border: 2px solid #4ef09d;
+  color: #fff;
+  padding: 2.5rem;
+  border-radius: 1rem;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 1000px; 
+  max-width: 95vw;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  }
+
+.modalButtons button {
+  background-color: #4ef09d;
+  width: 90px;
+  padding: 5px ;
+  margin-top: 35px;
+  margin-right: 8px;
+  color: #000;
+  border: none;
+  border-radius: 10px;
+  transition: 0.2s all ease-in-out;
+  cursor: pointer;
+  }
+
+.editModalBox input {
+  width: 100%;
+  height: 40px;
+  padding: 10px;
+  margin: 10px;
+  border: 2px solid #eaeaea;
+  border-radius: 10px;
+  font-size: 1rem;
+  outline: none;
+  background-color: #333333;
+  border: none !important;
+  border-bottom: 1px solid #4ef09d !important;
+  color: #fff;
+  }
+
+.box-input {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  flex-wrap: wrap;   
+}
+
+.box-input span{
+  font-size: 14px;
+  color: #d02633;
+  margin-right: 10px;
+  
+}

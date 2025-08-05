@@ -1,0 +1,75 @@
+.item {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #333333;
+  color: #fff;
+  padding: 10px 20px;
+  margin: 15px;
+  border-radius: 10px;
+}
+.item p{
+  flex-basis: 0;
+  flex-grow: 1;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 4px 0;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+.item span{
+  display: inline-block;
+  text-align: center;
+  margin-left: 10px;
+  color: #4ef09d;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.item button{
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  margin:0 5px;
+  background-color: #4ef09d;
+  border-radius: 5px;
+  width: 60px;
+}
+.Buttons {
+  display: flex;
+}
+
+.item input[type="checkbox"] {
+  accent-color: #4ef09d; 
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+  margin-left: 15px;
+  margin-bottom: 5px;
+  }
+  
+@media (max-width: 800px) {
+  .item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    }
+  
+  .item button {
+    margin: 5px 0;
+    }
+  
+  .item input[type="checkbox"] {
+    align-self: flex-start;
+    }
+  .Buttons {
+    align-items: flex-start;
+    gap: 10px;
+    }
+  }
+  
+

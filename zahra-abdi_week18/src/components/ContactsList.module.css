@@ -1,0 +1,31 @@
+.container {
+    width: 100%;
+    margin-bottom: 30px;
+}
+.container h3{
+    margin-top: 30px;
+    color: #fff;
+    font-size: 1.5rem;
+    text-align: center;
+}
+
+.contacts{
+    border: 2px solid #4ef09d;
+    list-style: none;
+    margin-top: 20px;
+    padding: 5px;
+    border-radius: 15px;
+}
+
+
+.message {
+    background-color: #333333;
+    border-bottom: 1px solid #4ef09d;
+    height: 100px;
+    line-height: 100px;
+    text-align: center;
+    margin-top: 20px;
+    border-radius: 15px;
+    color: #fff;
+    font-weight: 500;
+}

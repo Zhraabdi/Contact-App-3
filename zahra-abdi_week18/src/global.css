@@ -1,0 +1,30 @@
+@font-face {
+  font-family: "iranyekanwebmedium";
+  src: url("../src/font/YekanBakhMedium.woff") format("woff");
+}
+
+:root {
+  font-family:  "iranyekanwebmedium" , sans-serif;;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "iranyekanwebmedium" , sans-serif;;
+  margin: auto;
+  max-width: 1200px;
+  min-height: 100vh;
+  padding: 10px;
+  background-color: #1a1a1a;
+}
+
+input,button,a,textarea,select{
+  font-family: "iranyekanwebmedium" , sans-serif;
+}
+
